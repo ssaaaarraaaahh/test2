@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>ROFA BRAND | شنط هاند ميد بحُب ✨</title>
+  <link rel="icon" type="image/jpeg" href="logo.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand-logo-wrap">
+        <img src="logo.jpg" alt="ROFA Brand Logo" class="brand-logo-img">
+        <div class="brand-text">
+          <span class="brand-name">ROFA BRAND</span>
+          <span class="brand-slogan" data-i18n="brandSlogan">شنط هاند ميد بحُب ✨</span>
+        </div>
+      </a>
+
+      <nav class="nav-menu" id="navMenu">
+        <a href="#home" class="nav-link" data-i18n="navHome">الرئيسية</a>
+        <a href="#products" class="nav-link" data-i18n="navProducts">الشنط</a>
+        <a href="#accessories" class="nav-link" data-i18n="navAccessories">إكسسوارات الشنط</a>
+        <a href="#reviews" class="nav-link" data-i18n="navReviews">آراء البنات</a>
+        <a href="#about" class="nav-link" data-i18n="navAbout">عن روفا</a>
+        <a href="#contact" class="nav-link" data-i18n="navContact">كلمينا</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="lang-btn" id="langToggleBtn" aria-label="تبديل اللغة / Switch Language">EN</button>
+        <button class="cart-btn" id="headerCartBtn" aria-label="سلة المشتريات / Cart">
+          🛒
+          <span class="cart-badge" id="cartCountBadge" style="display: none;">0</span>
+        </button>
+        <button class="mobile-toggle" id="mobileToggle" aria-label="القائمة / Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero-section" id="home">
+    <div class="hero-glow-1"></div>
+    <div class="hero-glow-2"></div>
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-badge" data-i18n="heroBadge">كولكشن جديد ومميز ✨</div>
+
+        <h1 class="hero-title">
+          <span data-i18n="heroTitlePrefix">شنط هاند ميد</span><br>
+          <span data-i18n="heroTitleHighlight">اتعملت بحب عشانك 💕</span>
+        </h1>
+
+        <p class="hero-description" data-i18n="heroDesc">كل شنطة معمولة بإيدينا مخصوص عشانك، بنختار أحسن متاريل .. عشان تطلعي بشنطة شبهك .</p>
+
+        <div class="hero-actions">
+          <a href="#products" class="btn-primary" data-i18n="heroShopBtn">شوفي الكولكشن بتاعنا 👜</a>
+        </div>
+
+        <div class="hero-features-bar">
+          <div class="hero-feat-item">
+            <span class="hero-feat-icon">💎</span>
+            <div class="hero-feat-text"><h4 data-i18n="featHandmade">شغل إيد 100%</h4></div>
+          </div>
+          <div class="hero-feat-item">
+            <span class="hero-feat-icon">✨</span>
+            <div class="hero-feat-text">
+              <h4 data-i18n="featQuality">خامات نضيفة ومستوردة</h4>
+              <p data-i18n="featQualityDesc">خرز كريستال بيلمع وسلاسل قوية</p>
+            </div>
+          </div>
+          <div class="hero-feat-item">
+            <span class="hero-feat-icon">🚚</span>
+            <div class="hero-feat-text">
+              <h4 data-i18n="featShipping">شحن سريع لباب بيتك</h4>
+              <p data-i18n="featShippingDesc">توصيل آمن لكل محافظات مصر</p>
+            </div>
+          </div>
+          <div class="hero-feat-item">
+            <span class="hero-feat-icon">🎁</span>
+            <div class="hero-feat-text">
+              <h4 data-i18n="featGift">تغليف هدية شيك</h4>
+              <p data-i18n="featGiftDesc">بوكس وكارت إهداء للهدايا</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Bags (10) -->
+  <section class="products-section" id="products">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag" data-i18n="prodsTag">كولكشن الشنط</span>
+        <h2 class="section-title" data-i18n="prodsTitle">أحلى كولكشن شنط هاند ميد</h2>
+        <p class="section-subtitle" data-i18n="prodsSubtitle">اختاري الشنطة اللي تليق عليكي، ومتاح ننفذلك أي لون أو مقاس مخصوص.</p>
+      </div>
+      <div class="products-grid" id="productsGrid"></div>
+    </div>
+  </section>
+
+  <!-- Accessories (5) -->
+  <section class="accessories-section" id="accessories">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag" data-i18n="accTag">إكسسوارات روفا ✨</span>
+        <h2 class="section-title" data-i18n="accTitle">إكسسوارات الشنط</h2>
+        <p class="section-subtitle" data-i18n="accSubtitle">لمسات تكمل شياكة شنطتك.. سلاسل دهبي، تعليقات خرز ولولي صغير متصممة بحب.</p>
+      </div>
+      <div class="accessories-grid" id="accessoriesGrid"></div>
+    </div>
+  </section>
+
+  <!-- Reviews (20 moving screenshots) -->
+  <section class="reviews-section" id="reviews">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag" data-i18n="revsTag">ريفيوهات العميلات</span>
+        <h2 class="section-title" data-i18n="revsTitle">سكرين شوتس لآراء العميلات</h2>
+        <p class="section-subtitle" data-i18n="revsSubtitle">فرحانين بتجارب وصور عميلات روفا 💕</p>
+      </div>
+    </div>
+    <div class="marquee-container">
+      <div class="marquee-track" id="reviewsTrack"></div>
+    </div>
+    <div class="container reviews-cta-wrap">
+      <a href="#" class="btn-share-review" id="shareReviewBtn" target="_blank" rel="noopener">
+        💬 <span data-i18n="shareReviewBtn">شاركينا رأيك وصورة شنطتك على الواتساب</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="about-section" id="about">
+    <div class="container">
+      <div class="about-card">
+        <img src="logo.jpg" alt="ROFA Brand" class="about-logo-small">
+        <span class="section-tag" data-i18n="aboutTag">حكايتنا</span>
+        <h3 data-i18n="aboutTitle">براند مصري اتعمل بكل حُب</h3>
+        <p data-i18n="aboutText">بدأنا ROFA علشان نعمل شنط هاند ميد مختلفة ومميزة، بنهتم بأصغر تفصيلة في كل شنطة كأنها قطعة فنية، وبنستخدم خامات عالية تعيش وتفضل تلمع معاكي في كل مشوار ومناسبة، عشان تلبسي حاجة شيك وما حدش لابس شبهها.</p>
+        <div class="brand-values">
+          <span class="val-item">🌸 <span data-i18n="valHandmade">شغل يدوي متقن</span></span>
+          <span class="val-item">💎 <span data-i18n="valQuality">خامات نضيفة ومضمونة</span></span>
+          <span class="val-item">🎨 <span data-i18n="valCustom">متاح تنفيذ ألوان مخصوصة</span></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="contact-section" id="contact">
+    <div class="container">
+      <div class="contact-box">
+        <span class="section-tag" style="background: rgba(255,255,255,0.2); color:#fff; border-color: rgba(255,255,255,0.4);" data-i18n="contactTag">معاكي في أي وقت</span>
+        <h3 data-i18n="contactTitle">محتاجة تسألي عن أي حاجة؟</h3>
+        <p data-i18n="contactSubtitle">عاوزة تسألي عن تفاصيل شنطة، تغيري لون، أو تطلبي ديزاين مخصوص ليكي؟ ابعتيلنا على الواتساب أو انستجرام وهنرد عليكي في ثواني.</p>
+        <div class="social-buttons-grid">
+          <a href="#" class="social-btn wa" id="contactWaBtn" target="_blank" rel="noopener"><span>💬</span><span data-i18n="contactWa">واتساب روفا</span></a>
+          <a href="#" class="social-btn ig" id="contactIgBtn" target="_blank" rel="noopener"><span>📸</span><span data-i18n="contactIg">انستجرام روفا</span></a>
+          <a href="#" class="social-btn fb" id="contactFbBtn" target="_blank" rel="noopener"><span>👤</span><span data-i18n="contactFb">فيسبوك روفا</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <img src="logo.jpg" alt="ROFA Brand" class="footer-logo">
+      <div class="footer-brand">ROFA BRAND</div>
+      <p class="footer-desc" data-i18n="footerDesc">براند شنط وإكسسوارات هاند ميد مصرية.. كل قطعة معمولة بإيد وبكل حُب عشانك.</p>
+      <div class="footer-copy">© ROFA BRAND 2026</div>
+    </div>
+  </footer>
+
+  <!-- Cart & WhatsApp checkout -->
+  <div class="modal-overlay" id="orderModalOverlay">
+    <div class="modal-container">
+      <div class="modal-header">
+        <h3 data-i18n="cartModalTitle">🛒 سلة الطلبات بتاعتك</h3>
+        <button class="modal-close-btn" id="modalCloseBtn" aria-label="قفل">×</button>
+      </div>
+
+      <div class="modal-body">
+        <div class="cart-items-list" id="cartItemsList"></div>
+        <div class="cart-summary" id="cartSummaryBox"></div>
+
+        <form class="checkout-form" id="checkoutForm" onsubmit="return false;">
+          <div class="form-group">
+            <label class="form-label"><span data-i18n="formName">اسمك بالكامل</span> <span class="req">*</span></label>
+            <input type="text" id="orderName" class="form-input" placeholder="مثال: سارة أحمد" required>
+          </div>
+          <div class="form-group">
+            <label class="form-label"><span data-i18n="formPhone">رقم الموبايل (اللي عليه الواتساب)</span> <span class="req">*</span></label>
+            <input type="tel" id="orderPhone" class="form-input" placeholder="010xxxxxxxx" inputmode="tel" required>
+          </div>
+          <div class="form-group">
+            <label class="form-label"><span data-i18n="formGov">المحافظة</span> <span class="req">*</span></label>
+            <select id="orderGov" class="form-select" required>
+              <option value="">-- اختاري محافظتك --</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label class="form-label"><span data-i18n="formAddress">العنوان بالتفصيل</span> <span class="req">*</span></label>
+            <textarea id="orderAddress" class="form-textarea" rows="2" placeholder="المنطقة، الشارع، رقم العمارة والشقة..." required></textarea>
+          </div>
+          <div class="form-group">
+            <label class="form-label" data-i18n="formNotes">ملاحظات أو تعديل لون عوزاه (اختياري)</label>
+            <textarea id="orderNotes" class="form-textarea" rows="2" placeholder="مثال: عاوزاها تتغلف كهدية، أو حابة السلسلة فضي مش دهبي..."></textarea>
+          </div>
+        </form>
+      </div>
+
+      <div class="modal-footer">
+        <button type="button" class="btn-cancel-modal" id="btnCloseModal" data-i18n="btnClose">قفل</button>
+        <button type="button" class="btn-send-whatsapp" id="btnConfirmOrder">
+          <span>📲</span><span data-i18n="btnConfirmWa">أكدي الطلب وابعتي على الواتساب</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <a href="#" class="floating-whatsapp" id="floatingWaBtn" target="_blank" rel="noopener" aria-label="تواصل فوري عبر واتساب">💬</a>
+  <div class="toast-notice" id="toastNotice"></div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
